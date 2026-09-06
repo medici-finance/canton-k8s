@@ -1,0 +1,8 @@
+# Codex project config: shareable config is committed; local state and
+# secrets are not. Credentials are forwarded from the environment
+# (`env_vars = [...]` in config.toml), never inlined.
+/.codex/*
+!/.codex/config.toml
+!/.codex/hooks.json
+!/.codex/rules/
+!/.codex/prompts/
